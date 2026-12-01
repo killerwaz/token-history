@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-01T14:26:34Z",
+  "collectedAt": "2026-12-01T15:00:09Z",
   "date": "2026-12-01",
   "host": "pc-a",
   "sources": {
     "claude": {
-      "cacheCreation": 894471,
-      "cacheRead": 22612443,
-      "costUSD": 14.136561,
-      "input": 348,
+      "cacheCreation": 900974,
+      "cacheRead": 24007059,
+      "costUSD": 14.561124,
+      "input": 372,
       "models": {
         "claude-haiku-5-5": {
           "cacheCreation": 73747,
@@ -19,16 +19,16 @@
           "total": 130946
         },
         "claude-opus-5-5": {
-          "cacheCreation": 820724,
-          "cacheRead": 22565292,
-          "costUSD": 14.12185,
-          "input": 340,
-          "output": 152082,
-          "total": 23538438
+          "cacheCreation": 827227,
+          "cacheRead": 23959908,
+          "costUSD": 14.546414,
+          "input": 364,
+          "output": 156758,
+          "total": 24944257
         }
       },
-      "output": 162122,
-      "total": 23669384
+      "output": 166798,
+      "total": 25075203
     }
   },
   "status": "partial",
