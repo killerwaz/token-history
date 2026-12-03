@@ -35,7 +35,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tn" x="257.50" y="108" font-size="12"><tspan class="im">stacked · █ ≈ 1.8M tokens · * in progress (faded)</tspan></text>
 <g class="row" style="animation-delay:0ms">
 <text class="tn" x="40" y="142" font-size="12"><tspan class="im">11-04</tspan></text>
-<text class="tn" x="98.00" y="142" font-size="12" textLength="87.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████▍</tspan></text>
+<text class="tn" x="98.00" y="142" font-size="12" textLength="87.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████▌</tspan></text>
 <text class="tn" x="828" y="142" font-size="12" text-anchor="end"><tspan class="i2">20M</tspan></text>
 </g>
 <g class="row" style="animation-delay:18ms">
@@ -44,7 +44,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:36ms">
 <text class="tn" x="40" y="176" font-size="12"><tspan class="im">11-06</tspan></text>
-<text class="tn" x="98.00" y="176" font-size="12" textLength="355.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">████████████████████████████████████████████████▏</tspan></text>
+<text class="tn" x="98.00" y="176" font-size="12" textLength="355.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">████████████████████████████████████████████████▍</tspan></text>
 <text class="tn" x="828" y="176" font-size="12" text-anchor="end"><tspan class="i2">85M</tspan></text>
 </g>
 <g class="row" style="animation-delay:54ms">
@@ -64,7 +64,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:108ms">
 <text class="tn" x="40" y="244" font-size="12"><tspan class="im">11-10</tspan></text>
-<text class="tn" x="98.00" y="244" font-size="12" textLength="166.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████████</tspan></text>
+<text class="tn" x="98.00" y="244" font-size="12" textLength="174.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████████▏</tspan></text>
 <text class="tn" x="828" y="244" font-size="12" text-anchor="end"><tspan class="i2">41M</tspan></text>
 </g>
 <g class="row" style="animation-delay:126ms">
@@ -78,12 +78,12 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:162ms">
 <text class="tn" x="40" y="295" font-size="12"><tspan class="im">11-13</tspan></text>
-<text class="tn" x="98.00" y="295" font-size="12" textLength="210.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">████████████████████████████▌</tspan></text>
+<text class="tn" x="98.00" y="295" font-size="12" textLength="210.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">████████████████████████████▋</tspan></text>
 <text class="tn" x="828" y="295" font-size="12" text-anchor="end"><tspan class="i2">51M</tspan></text>
 </g>
 <g class="row" style="animation-delay:180ms">
 <text class="tn" x="40" y="312" font-size="12"><tspan class="im">11-14</tspan></text>
-<text class="tn" x="98.00" y="312" font-size="12" textLength="108.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">██████████████▏</tspan></text>
+<text class="tn" x="98.00" y="312" font-size="12" textLength="108.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">██████████████▎</tspan></text>
 <text class="tn" x="828" y="312" font-size="12" text-anchor="end"><tspan class="i2">25M</tspan></text>
 </g>
 <g class="row" style="animation-delay:198ms">
@@ -96,7 +96,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:234ms">
 <text class="tn" x="40" y="363" font-size="12"><tspan class="im">11-17</tspan></text>
-<text class="tn" x="98.00" y="363" font-size="12" textLength="145.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████▏</tspan></text>
+<text class="tn" x="98.00" y="363" font-size="12" textLength="145.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████▎</tspan></text>
 <text class="tn" x="243.00" y="363" font-size="12" textLength="50.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-codex">██████▋</tspan></text>
 <text class="tn" x="828" y="363" font-size="12" text-anchor="end"><tspan class="i2">46M</tspan></text>
 </g>
@@ -138,7 +138,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:396ms">
 <text class="tn" x="40" y="516" font-size="12"><tspan class="im">11-26</tspan></text>
-<text class="tn" x="98.00" y="516" font-size="12" textLength="261.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████████████████████▌</tspan></text>
+<text class="tn" x="98.00" y="516" font-size="12" textLength="261.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████████████████████████▋</tspan></text>
 <text class="tn" x="828" y="516" font-size="12" text-anchor="end"><tspan class="i2">63M</tspan></text>
 </g>
 <g class="row" style="animation-delay:414ms">
@@ -160,27 +160,27 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="row" style="animation-delay:486ms">
 <text class="tn" x="40" y="601" font-size="12"><tspan class="im">12-01</tspan></text>
-<text class="tn" x="98.00" y="601" font-size="12" textLength="108.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">██████████████▉</tspan></text>
+<text class="tn" x="98.00" y="601" font-size="12" textLength="108.75" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">███████████████</tspan></text>
 <text class="tn" x="828" y="601" font-size="12" text-anchor="end"><tspan class="i2">26M</tspan></text>
 </g>
 <g class="row" style="animation-delay:504ms">
 <text class="tn" x="40" y="618" font-size="12" font-weight="600"><tspan class="i2">12-02</tspan></text>
 <text class="tn" x="98.00" y="618" font-size="12" textLength="638.00" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">████████████████████████████████████████████████████████████████████████████████████████</tspan></text>
-<text class="tn" x="828" y="618" font-size="12" text-anchor="end" font-weight="700"><tspan>156M</tspan></text>
+<text class="tn" x="828" y="618" font-size="12" text-anchor="end" font-weight="700"><tspan>155M</tspan></text>
 </g>
 <g class="row" style="animation-delay:522ms">
 <text class="tn" x="40" y="635" font-size="12"><tspan class="im">12-03</tspan></text>
-<text class="tn" x="98.00" y="635" font-size="12" textLength="7.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude wip">▊</tspan></text>
-<text class="tn" x="828" y="635" font-size="12" text-anchor="end"><tspan class="i2">1.4M</tspan></text>
+<text class="tn" x="98.00" y="635" font-size="12" textLength="181.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude wip">████████████████████████▋</tspan></text>
+<text class="tn" x="828" y="635" font-size="12" text-anchor="end"><tspan class="i2">43M</tspan></text>
 <text class="tn" x="832" y="635" font-size="12"><tspan class="im">*</tspan></text>
 </g>
 <line class="grid" x1="40" y1="647" x2="840" y2="647"/>
-<text class="tn" x="40" y="669" font-size="12" font-weight="700">TOTAL  571M tokens<tspan class="i2" font-weight="400"> · $405 API-equivalent</tspan></text>
+<text class="tn" x="40" y="669" font-size="12" font-weight="700">TOTAL  612M tokens<tspan class="i2" font-weight="400"> · $422 API-equivalent</tspan></text>
 <text class="tn" x="90.75" y="686" font-size="12" textLength="7.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-claude">█</tspan></text>
-<text class="tn" x="105.25" y="686" font-size="12"><tspan class="i2">claude-code 530M (93%)</tspan></text>
+<text class="tn" x="105.25" y="686" font-size="12"><tspan class="i2">claude-code 571M (93%)</tspan></text>
 <text class="tn" x="286.50" y="686" font-size="12" textLength="7.25" lengthAdjust="spacingAndGlyphs"><tspan class="s-codex">█</tspan></text>
 <text class="tn" x="301.00" y="686" font-size="12"><tspan class="i2">codex 41M (7%)</tspan></text>
-<text class="tn" x="424.25" y="686" font-size="12"><tspan class="im">peak 156M on 12-02</tspan></text>
-<text class="tn" x="40" y="720" font-size="12"><tspan class="im"># Generated 2026-12-02 18:30 UTC</tspan></text>
+<text class="tn" x="424.25" y="686" font-size="12"><tspan class="im">peak 155M on 12-02</tspan></text>
+<text class="tn" x="40" y="720" font-size="12"><tspan class="im"># Generated 2026-12-03 17:57 UTC</tspan></text>
 <text class="tn" x="40" y="737" font-size="12"><tspan class="im">$ </tspan><tspan class="cur">█</tspan></text>
 </svg>
