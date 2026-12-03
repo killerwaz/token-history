@@ -54,9 +54,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path class="s-codex" d="M715.7,306.4 V302.8 a4.0,4.0 0 0 1 4.0,-4.0 h22.1 a4.0,4.0 0 0 1 4.0,4.0 V306.4 Z"/>
 <text class="tm" x="730.8" y="336" font-size="10.5" text-anchor="middle">11/16</text>
 <path class="s-claude" d="M764.2,316.0 V305.9 a4.0,4.0 0 0 1 4.0,-4.0 h22.1 a4.0,4.0 0 0 1 4.0,4.0 V316.0 Z"/>
-<path class="s-claude wip" d="M812.7,316.0 V269.1 a4.0,4.0 0 0 1 4.0,-4.0 h22.1 a4.0,4.0 0 0 1 4.0,4.0 V316.0 Z"/>
+<path class="s-claude wip" d="M812.7,316.0 V266.0 a4.0,4.0 0 0 1 4.0,-4.0 h22.1 a4.0,4.0 0 0 1 4.0,4.0 V316.0 Z"/>
 <text class="tm" x="827.8" y="336" font-size="10.5" text-anchor="middle">11/30</text>
 <text class="t" x="536.8" y="128.3" font-size="11.5" font-weight="600" text-anchor="middle">802M</text>
-<text class="t" x="827.8" y="257.1" font-size="11.5" font-weight="600" text-anchor="middle">227M</text>
-<text class="tm" x="28" y="354" font-size="10.5">Generated 2026-12-03 18:05 UTC</text>
+<text class="t" x="827.8" y="254.0" font-size="11.5" font-weight="600" text-anchor="middle">241M</text>
+<text class="tm" x="28" y="354" font-size="10.5">Generated 2026-12-03 18:30 UTC</text>
 </svg>
