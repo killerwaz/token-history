@@ -44,13 +44,13 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M744.0,308.0 Q723.8,316.6 719.0,338.0"/>
 <path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M717.5,332.7 L719.0,338.0 M719.0,338.0 L722.6,333.8"/>
 <text class="hx" x="750.0" y="306.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(-1.6 750.0 306.0)">CLAUDE CODE</text>
-<text class="hx2" x="750.0" y="322.0" font-size="12" text-anchor="start" transform="rotate(-1.4 750.0 322.0)">0*</text>
+<text class="hx2" x="750.0" y="322.0" font-size="12" text-anchor="start" transform="rotate(-1.4 750.0 322.0)">0</text>
 </g>
 <g class="late">
 <path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M744.0,308.0 Q725.0,311.1 719.0,329.4"/>
 <path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M718.1,323.9 L719.0,329.4 M719.0,329.4 L723.0,325.5"/>
 <text class="hx" x="750.0" y="306.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 306.0)">CODEX</text>
-<text class="hx2" x="750.0" y="322.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 322.0)">7.1M*</text>
+<text class="hx2" x="750.0" y="322.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 322.0)">7.1M</text>
 </g>
 <g class="late">
 <path class="ink" stroke-width="1.6" d="M555.5,143.2 Q559.3,146.4 559.5,148.2 Q559.6,150.1 561.0,151.8 Q562.4,153.6 561.3,155.3 Q560.2,157.0 559.0,159.1 Q557.9,161.2 556.4,162.8 Q555.0,164.5 553.6,165.6 Q552.1,166.8 549.7,167.3 Q547.3,167.8 544.9,168.4 Q542.6,169.0 540.2,168.6 Q537.8,168.2 535.6,169.0 Q533.3,169.7 531.1,167.9 Q528.8,166.0 526.6,164.9 Q524.4,163.8 522.8,162.7 Q521.3,161.5 520.7,160.0 Q520.0,158.5 518.7,156.4 Q517.4,154.3 518.2,152.3 Q519.0,150.3 519.1,148.5 Q519.1,146.7 521.1,144.9 Q523.1,143.1 525.1,141.5 Q527.0,139.9 529.1,140.1 Q531.1,140.2 533.3,138.7 Q535.5,137.2 537.9,137.7 Q540.4,138.3 542.8,137.4 Q545.1,136.5 547.5,137.9 Q549.8,139.3 552.0,140.3 Q554.2,141.2 555.9,143.3 Q557.6,145.4 558.9,146.8 Q560.1,148.2 560.3,149.8 Q560.5,151.4 560.8,153.4 L561.1,155.4"/>
@@ -59,5 +59,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="hx" x="656.8" y="98.4" font-size="13.5" text-anchor="start" font-weight="700" transform="rotate(0.2 656.8 98.4)">THE DAY THE AGENTS TOOK OVER</text>
 <text class="hx2" x="658.8" y="115.4" font-size="12" text-anchor="start" transform="rotate(0.3 658.8 115.4)">(155M tokens. one day. dec 02.)</text>
 </g>
-<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(0.4 28.0 386.0)">Generated 2026-12-10 10:14 UTC</text>
+<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(0.4 28.0 386.0)">Generated 2026-12-12 10:15 UTC</text>
 </svg>
