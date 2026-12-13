@@ -1,0 +1,38 @@
+{
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-13T10:14:05Z",
+  "date": "2026-12-13",
+  "host": "pc-a",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 566400,
+      "costUSD": 0.543514,
+      "input": 31460,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 27904,
+          "input": 7204,
+          "modelNameIsFallback": true,
+          "output": 324,
+          "reasoningOutput": 148,
+          "total": 35432
+        },
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 538496,
+          "input": 24256,
+          "output": 3292,
+          "reasoningOutput": 23,
+          "total": 566044
+        }
+      },
+      "output": 3616,
+      "reasoningOutput": 171,
+      "total": 601476
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Dhaka"
+}
