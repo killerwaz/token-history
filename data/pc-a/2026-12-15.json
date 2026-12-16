@@ -1,27 +1,27 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-16T15:00:11Z",
+  "collectedAt": "2026-12-16T19:27:50Z",
   "date": "2026-12-15",
   "host": "pc-a",
   "sources": {
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 32397727,
-      "costUSD": 17.294851,
-      "input": 216525,
+      "cacheRead": 23922299,
+      "costUSD": 12.896104,
+      "input": 170343,
       "models": {
         "gpt-6.3-astra": {
           "cacheCreation": 0,
-          "cacheRead": 32397727,
-          "input": 216525,
-          "output": 65089,
-          "reasoningOutput": 7073,
-          "total": 32679341
+          "cacheRead": 23922299,
+          "input": 170343,
+          "output": 49111,
+          "reasoningOutput": 4466,
+          "total": 24141753
         }
       },
-      "output": 65089,
-      "reasoningOutput": 7073,
-      "total": 32679341
+      "output": 49111,
+      "reasoningOutput": 4466,
+      "total": 24141753
     }
   },
   "status": "final",
