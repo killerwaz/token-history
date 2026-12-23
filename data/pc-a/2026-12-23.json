@@ -1,26 +1,34 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-22T18:30:09Z",
+  "collectedAt": "2026-12-23T08:03:23Z",
   "date": "2026-12-23",
   "host": "pc-a",
   "sources": {
     "claude": {
-      "cacheCreation": 1290552,
-      "cacheRead": 4820170,
-      "costUSD": 21.814442,
-      "input": 36,
+      "cacheCreation": 2483864,
+      "cacheRead": 27485252,
+      "costUSD": 44.094394,
+      "input": 240,
       "models": {
         "claude-fable-5-2": {
-          "cacheCreation": 1290552,
-          "cacheRead": 4820170,
-          "costUSD": 21.814442,
-          "input": 36,
-          "output": 198615,
-          "total": 6309373
+          "cacheCreation": 1905399,
+          "cacheRead": 13046355,
+          "costUSD": 35.139155,
+          "input": 80,
+          "output": 254131,
+          "total": 15205965
+        },
+        "claude-opus-5-6": {
+          "cacheCreation": 578465,
+          "cacheRead": 14438897,
+          "costUSD": 8.955239,
+          "input": 160,
+          "output": 71955,
+          "total": 15089477
         }
       },
-      "output": 198615,
-      "total": 6309373
+      "output": 326086,
+      "total": 30295442
     }
   },
   "status": "partial",
