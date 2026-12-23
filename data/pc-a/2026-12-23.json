@@ -1,36 +1,36 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-23T08:09:16Z",
+  "collectedAt": "2026-12-23T19:35:05Z",
   "date": "2026-12-23",
   "host": "pc-a",
   "sources": {
     "claude": {
-      "cacheCreation": 2483864,
-      "cacheRead": 27485252,
-      "costUSD": 44.094394,
-      "input": 240,
+      "cacheCreation": 3236713,
+      "cacheRead": 33241421,
+      "costUSD": 53.490868,
+      "input": 312,
       "models": {
         "claude-fable-5-2": {
-          "cacheCreation": 1905399,
-          "cacheRead": 13046355,
-          "costUSD": 35.139155,
-          "input": 80,
-          "output": 254131,
-          "total": 15205965
+          "cacheCreation": 2122830,
+          "cacheRead": 16033368,
+          "costUSD": 39.546598,
+          "input": 118,
+          "output": 262402,
+          "total": 18418718
         },
         "claude-opus-5-6": {
-          "cacheCreation": 578465,
-          "cacheRead": 14438897,
-          "costUSD": 8.955239,
-          "input": 160,
-          "output": 71955,
-          "total": 15089477
+          "cacheCreation": 1113883,
+          "cacheRead": 17208053,
+          "costUSD": 13.944271,
+          "input": 194,
+          "output": 79541,
+          "total": 18401671
         }
       },
-      "output": 326086,
-      "total": 30295442
+      "output": 341943,
+      "total": 36820389
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Dhaka"
 }
