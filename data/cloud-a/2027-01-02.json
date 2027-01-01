@@ -1,0 +1,36 @@
+{
+  "ccusageVersion": "20.1.4",
+  "collectedAt": "2027-01-01T20:28:56Z",
+  "date": "2027-01-02",
+  "host": "cloud-a",
+  "sources": {
+    "claude": {
+      "cacheCreation": 1220478,
+      "cacheRead": 51174569,
+      "costUSD": 29.104611,
+      "input": 180,
+      "models": {
+        "claude-fable-5-2": {
+          "cacheCreation": 891401,
+          "cacheRead": 48753379,
+          "costUSD": 25.960924,
+          "input": 154,
+          "output": 48665,
+          "total": 49693599
+        },
+        "claude-opus-5-6": {
+          "cacheCreation": 329077,
+          "cacheRead": 2421190,
+          "costUSD": 3.143687,
+          "input": 26,
+          "output": 50698,
+          "total": 2800991
+        }
+      },
+      "output": 99363,
+      "total": 52494590
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Dhaka"
+}

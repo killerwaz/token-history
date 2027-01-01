@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.1.4",
+  "collectedAt": "2027-01-01T20:28:56Z",
+  "date": "2026-11-23",
+  "host": "cloud-a",
+  "sources": {
+    "claude": {
+      "cacheCreation": 79866,
+      "cacheRead": 2355973,
+      "costUSD": 1.437763,
+      "input": 30,
+      "models": {
+        "claude-opus-5-5": {
+          "cacheCreation": 79866,
+          "cacheRead": 2355973,
+          "costUSD": 1.437763,
+          "input": 30,
+          "output": 16376,
+          "total": 2452245
+        }
+      },
+      "output": 16376,
+      "total": 2452245
+    }
+  },
+  "status": "final",
+  "timezone": "Asia/Dhaka"
+}
