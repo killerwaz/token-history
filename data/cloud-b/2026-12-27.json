@@ -1,0 +1,44 @@
+{
+  "ccusageVersion": "20.1.8",
+  "collectedAt": "2027-01-01T20:33:38Z",
+  "date": "2026-12-27",
+  "host": "cloud-b",
+  "sources": {
+    "claude": {
+      "cacheCreation": 5208216,
+      "cacheRead": 51496995,
+      "costUSD": 59.436253,
+      "input": 1267,
+      "models": {
+        "claude-haiku-5-5": {
+          "cacheCreation": 8707,
+          "cacheRead": 16238,
+          "costUSD": 0.003169,
+          "input": 12,
+          "output": 3834,
+          "total": 28791
+        },
+        "claude-opus-5-6": {
+          "cacheCreation": 5130497,
+          "cacheRead": 50590143,
+          "costUSD": 59.033413,
+          "input": 1239,
+          "output": 597490,
+          "total": 56319369
+        },
+        "claude-sonnet-5-6": {
+          "cacheCreation": 69012,
+          "cacheRead": 890614,
+          "costUSD": 0.399671,
+          "input": 16,
+          "output": 3453,
+          "total": 963095
+        }
+      },
+      "output": 604777,
+      "total": 57311255
+    }
+  },
+  "status": "final",
+  "timezone": "Asia/Dhaka"
+}
