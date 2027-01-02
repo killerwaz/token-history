@@ -1,34 +1,34 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2027-01-01T23:32:04Z",
+  "collectedAt": "2027-01-02T10:56:58Z",
   "date": "2027-01-02",
   "host": "cloud-a",
   "sources": {
     "claude": {
-      "cacheCreation": 4975210,
-      "cacheRead": 122978724,
-      "costUSD": 67.531752,
-      "input": 454,
+      "cacheCreation": 12922345,
+      "cacheRead": 224023950,
+      "costUSD": 145.60794,
+      "input": 1106,
       "models": {
         "claude-fable-5-2": {
-          "cacheCreation": 976263,
-          "cacheRead": 102469940,
-          "costUSD": 39.657092,
-          "input": 302,
-          "output": 88512,
-          "total": 103535017
+          "cacheCreation": 1553231,
+          "cacheRead": 157353032,
+          "costUSD": 65.272662,
+          "input": 750,
+          "output": 223609,
+          "total": 159130622
         },
         "claude-opus-5-6": {
-          "cacheCreation": 3998947,
-          "cacheRead": 20508784,
-          "costUSD": 27.87466,
-          "input": 152,
-          "output": 188878,
-          "total": 24696761
+          "cacheCreation": 11369114,
+          "cacheRead": 66670918,
+          "costUSD": 80.335278,
+          "input": 356,
+          "output": 507705,
+          "total": 78548093
         }
       },
-      "output": 277390,
-      "total": 128231778
+      "output": 731314,
+      "total": 237678715
     }
   },
   "status": "partial",
